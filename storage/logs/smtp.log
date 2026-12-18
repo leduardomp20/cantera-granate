@@ -1,0 +1,17 @@
+[2026-12-08 11:09:12] Recibo REC-0001 no enviado a carlos.test@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-08 11:09:13] Recibo REC-0002 no enviado a cmendoza.ejemplo@correo.com: Envío SMTP deshabilitado en config/config.php.
+[2026-12-08 11:09:13] Error enviando rechazo pago #3: Envío SMTP deshabilitado en config/config.php.
+[2026-12-08 11:28:43] Recibo REC-0003 no enviado a cmendoza.ejemplo@correo.com: Envío SMTP deshabilitado en config/config.php.
+[2026-12-08 11:29:27] Error enviando rechazo pago #4: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 12:45:15] Recibo REC-0004 no enviado a prueba.v4@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 12:45:16] Recibo REC-0005 no enviado a prueba.v4@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 12:45:32] Recibo REC-0004 no enviado a prueba.v4@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 12:45:33] Recibo REC-0005 no enviado a prueba.v4@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 14:25:55] Recibo REC-0004 no enviado a cmendoza.ejemplo@correo.com: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:09:47] Recibo REC-0005 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:09:49] Recibo REC-0006 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:10:06] Recibo REC-0005 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:10:07] Recibo REC-0006 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:10:41] Recibo REC-0005 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:10:42] Recibo REC-0006 no enviado a v5@carabobofc.org: Envío SMTP deshabilitado en config/config.php.
+[2026-12-16 15:18:13] Recibo REC-0005 no enviado a cmendoza.ejemplo@correo.com: Envío SMTP deshabilitado en config/config.php.

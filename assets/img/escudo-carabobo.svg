@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <defs>
+    <linearGradient id="granateGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7A1C24"/>
+      <stop offset="100%" stop-color="#5E1219"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC07D"/>
+      <stop offset="100%" stop-color="#C5A059"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield Outer Gold Border -->
+  <path d="M60 6 L110 22 V68 C110 100 88 122 60 134 C32 122 10 100 10 68 V22 L60 6 Z" fill="url(#goldGrad)"/>
+  <!-- Shield Inner Granate -->
+  <path d="M60 12 L104 26 V67 C104 95 84 115 60 126 C36 115 16 95 16 67 V26 L60 12 Z" fill="url(#granateGrad)"/>
+  <!-- Diagonal White Stripe Accent -->
+  <path d="M22 40 H98 V50 H22 Z" fill="#FFFFFF" opacity="0.95"/>
+  <!-- Top Crown Stars -->
+  <circle cx="60" cy="27" r="4" fill="#C5A059"/>
+  <circle cx="44" cy="30" r="2.5" fill="#C5A059"/>
+  <circle cx="76" cy="30" r="2.5" fill="#C5A059"/>
+  <!-- Monogram CFC -->
+  <text x="60" y="48.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="11" fill="#5E1219" letter-spacing="1.5">CARABOBO FC</text>
+  <!-- Football Crest Center -->
+  <circle cx="60" cy="84" r="22" fill="#111111" stroke="#C5A059" stroke-width="2.5"/>
+  <polygon points="60,70 69,77 65,88 55,88 51,77" fill="#FFFFFF"/>
+  <path d="M60 62 V70 M69 77 L78 73 M65 88 L72 98 M55 88 L48 98 M51 77 L42 73" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="60" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="7" fill="#C5A059" letter-spacing="0.8">CANTERA GRANATE</text>
+</svg>

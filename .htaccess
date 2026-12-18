@@ -1,0 +1,41 @@
+# ============================================================================
+# .htaccess Raiz - Cantera Granate Carabobo FC (Compatible Apache / LiteSpeed / cPanel)
+# ============================================================================
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloquear acceso directo a directorios internos sensibles
+    RewriteRule ^(app|config|database|cron|storage)/ - [F,L]
+
+    # Bloquear acceso a archivos ocultos (.env, .git, .htaccess, etc.)
+    RewriteRule (^|/)\. - [F,L]
+
+    # Si el archivo o directorio fisico existe (assets/css, assets/js, etc.), servir directo
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Redirigir rutas limpias al Front Controller
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+# Bloquear archivos sensibles por extension
+<FilesMatch "\.(sql|log|md|example|sh|bak|ini|json|lock)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Cabeceras de seguridad HTTP
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
